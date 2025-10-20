@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tugas Praktikum Pemrograman</title>
+    <link rel="stylesheet" href="prak.css">
+</head>
+<body>
+    <h1 class="page-title">JavaScript</h1>
+
+    <div class="button-group">
+        <button id="toggleModeBtn" class="mode-btn">Mode Malam</button>
+        <button id="addCardBtn" class="add-btn">Tambah Card</button>
+        <button id="showFormBtn" class="form-btn">Buka Form Pop-up</button>
+        <button id="checkKomBtn" class="kom-btn">Cek KOM Mahasiswa TI</button>
+    </div>
+
+    
+    <div id="cardContainer" class="card-container"></div>
+
+    <div id="popupForm" class="popup-form">
+        <div class="form-content">
+            <span id="closeFormBtn" class="close-btn">&times;</span>
+            <h2>Isi Formulir</h2>
+            <form id="userForm">
+                <label for="nama">Nama:</label>
+                <input type="text" id="nama" required><br><br>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" required><br><br>
+
+                <label for="pesan">Pesan:</label>
+                <textarea id="pesan" rows="4" required></textarea><br><br>
+
+                <button type="submit">Kirim</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="prak.js"></script>
+</body>
+</html>
